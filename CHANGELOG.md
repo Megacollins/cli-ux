@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [Unreleased]
+
+### Bug Fixes
+
+* **security:** bump mocha to ^11.7.6 and add npm overrides for serialize-javascript and diff, resolving all 25 known vulnerabilities (2 critical, 15 high, 7 moderate, 1 low)
+* fix `npm test` exiting non-zero by switching the pretest/posttest scripts from yarn to npm equivalents
+* raise `engines.node` to `>=18.0.0` to match the supported toolchain
+
+### Features
+
+* add GitHub Actions CI workflow running build and tests on Node 18.x and 20.x
+
 ### [6.0.9](https://github.com/oclif/cli-ux/compare/v6.0.8...v6.0.9) (2022-01-31)
 
 
