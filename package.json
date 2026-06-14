@@ -76,9 +76,9 @@
   "scripts": {
     "build": "rm -rf lib && tsc",
     "lint": "eslint . --ext .ts --config .eslintrc",
-    "pretest": "yarn build --noEmit && tsc -p test --noEmit",
+    "pretest": "npm run build -- --noEmit && tsc -p test --noEmit",
     "test": "mocha --forbid-only \"test/**/*.test.ts\"",
-    "posttest": "yarn lint",
+    "posttest": "npm run lint",
     "prepublishOnly": "yarn run build"
   },
   "types": "lib/index.d.ts"
